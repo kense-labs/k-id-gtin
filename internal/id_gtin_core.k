@@ -1,4 +1,4 @@
-namespace core;
+namespace id_gtin_core;
 import std;
 
 fn all_digits(s: const u8[:]) -> bool {
