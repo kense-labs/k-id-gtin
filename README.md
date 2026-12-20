@@ -1,6 +1,6 @@
 # k-id-gtin
 
-K0194 · 商品编码校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0194 · 商品编码校验 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 GS1 GTIN-8/12/13/14 商品编码校验器，按自右向左 3/1 加权模 10 算法验证商品条码并支持校验位计算。
 
@@ -11,7 +11,7 @@ GS1 GTIN-8/12/13/14 商品编码校验器，按自右向左 3/1 加权模 10 算
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import id_gtin;`：
 
 ```sh
-k add kense-labs/k-id-gtin --version "^0.1.0"
+k add kense-labs/k-id-gtin --version "^0.1.1"
 k lock
 k audit
 ```
