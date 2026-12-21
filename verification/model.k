@@ -39,4 +39,10 @@ fn main() {
         law(k, want, rc == 0, ok);
         k += 1;
     }
+    var g14: u8[>..] = [];
+    let rc14 = id_gtin::to_gtin14("96385074", g14);
+    let post14 = rc14 == 0 && id_gtin::is_valid_gtin(g14[..])
+        && id_gtin::compute_check_digit("9638507") == 4
+        && id_gtin::gtin_type_name(14) == "GTIN-14";
+    law(k, true, rc14 == 0, post14);
 }

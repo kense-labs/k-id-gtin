@@ -2,6 +2,11 @@
 
 All notable changes to `k-id-gtin` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `is_valid_gtin`, `compute_check_digit`, `to_gtin14`, and `gtin_type_name` to `id_gtin`.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

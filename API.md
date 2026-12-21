@@ -3,8 +3,12 @@
 建议导入名为 `id_gtin`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-valid_gtin(input, options) -> Result
-gtin_diagnostic(error) -> Diagnostic
+valid_gtin(code: const u8[:], info: GtinInfo&) -> i64
+is_valid_gtin(code: const u8[:]) -> bool
+compute_check_digit(body: const u8[:]) -> i64
+to_gtin14(code: const u8[:], out: u8[>..]&) -> i64
+gtin_type_name(format_len: i64) -> const u8[:]
+gtin_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |
