@@ -4,5 +4,12 @@
   "mutant": [
     "if n != 8 && n != 12 && n != 13 && n != 14",
     "if n != 8 && n != 12 && n != 13"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 17,
+    "prefix": 16,
+    "previousFull": 16,
+    "previousSource": "2aefd1ecd9b335f8f5346851cec519be2f0ef3a4",
+    "preservedRowsSha256": "705814ae73773fc21332590c7faed07a1f2bac4a4be676e2ece55b0069adc9cd"
+  }
 }
