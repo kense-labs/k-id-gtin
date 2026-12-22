@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `2aefd1ecd9b335f8f5346851cec519be2f0ef3a4`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `55752a072e20e99b9c7c2c73f58369cc22ad9e3b`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为GS1 GTIN-8/12/13/14 商品编码校验器，按自右向左 3/1 加权模 10 算法验证商品条码并支持校验位计算。
-- [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 8 个，为假的有 8 个。
+- [独立判据及枚举](model.k) 生成 17 个观察值，期望为真的有 9 个，为假的有 8 个。
 - 输入边界为覆盖 GTIN-8、GTIN-12、GTIN-13、GTIN-14 合法编码、错误校验位与非法长度/非数字样本。
-- 契约文件 SHA-256 为 `52d7c1737f776bdd8d3e9749e18d44531480f473a5dda67d1fdc72f31fc09051`。
+- 契约文件 SHA-256 为 `beaa73a91c8060ea82d85adf6f18f5900e7418e88b0d101989d16fa946ae5152`。
 
 ## 结果
 
 ```text
-states: 31 generated, 16 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=15 Evaluate=15
-VERDICT: PASS
 states: 33 generated, 17 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=16 Evaluate=16
+VERDICT: PASS
+states: 35 generated, 18 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=17 Evaluate=17
 VERDICT: PASS
 ```
 
